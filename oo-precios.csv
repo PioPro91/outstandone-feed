@@ -1,5 +1,5 @@
 producto;tienda;color;talla;stock;precio;url;precio_anterior;fecha_bajada;defecto
-Arc'teryx Beta SL Jacket;Bergfreunde.es;;;1;439,96;https://www.bergfreunde.es/arcteryx-beta-sl-jacket-chaqueta-impermeable/;499,95;09/12/2026;1
+Arc'teryx Beta SL Jacket;Bergfreunde.es;;;1;424,96;https://www.bergfreunde.es/arcteryx-beta-sl-jacket-chaqueta-impermeable/;439,96;15/12/2026;1
 Arc'teryx Beta SL Jacket;Amazon.es;;;1;;https://www.amazon.es/s?k=Arc'teryx+Beta+SL+Jacket+hombre;;;0
 Patagonia Torrentshell 3L Jacket;Bergfreunde.es;;;1;199,95;https://www.bergfreunde.es/patagonia-torrentshell-3l-jacket-chaqueta-impermeable/;;;1
 Patagonia Torrentshell 3L Jacket;Deporvillage;;;1;;https://www.deporvillage.com/chaqueta-patagonia-torrentshell-3l-negro;;;0
@@ -22,16 +22,16 @@ Lowa Renegade Evo GTX Mid;Bergfreunde.es;;;1;190,86;https://www.bergfreunde.es/l
 Lowa Renegade Evo GTX Mid;Forum Sport;;;1;229,99;https://www.forumsport.com/es-es/lowa-bota-trekking-hombre-renegade-evo-gtx-mid-311916-1001011371-p;;;0
 Lowa Renegade Evo GTX Mid;Deporvillage;;;1;;https://www.deporvillage.com/botas-lowa-renegade-evo-mid-gore-tex-verde-humo;;;0
 Lowa Renegade Evo GTX Mid;Amazon.es;;;1;;https://www.amazon.es/s?k=Lowa+Renegade+Evo+GTX+Mid;;;0
-Salomon Quest 4 GTX;Forum Sport;;;1;150,91;https://www.forumsport.com/es-es/salomon-bota-trekking-hombre-quest-4-gtx-l41292600-1000704777-p;219,99;10/12/2026;1
+Salomon Quest 4 GTX;Forum Sport;;;1;152,45;https://www.forumsport.com/es-es/salomon-bota-trekking-hombre-quest-4-gtx-l41292600-1000704777-p;219,99;10/12/2026;1
 Salomon Quest 4 GTX;Deporvillage;;;1;;https://www.deporvillage.com/botas-salomon-quest-4-gore-tex;;;0
 Salomon Quest 4 GTX;Amazon.es;;;1;;https://www.amazon.es/SALOMON-Quest-Botas-Senderismo-Hombre/dp/B08LGY46Z5;;;0
-Hanwag Tatra II GTX;Bergfreunde.es;;;1;278,76;https://www.bergfreunde.es/hanwag-tatra-ii-gtx-botas-de-trekking/;339,95;09/12/2026;1
+Hanwag Tatra II GTX;Bergfreunde.es;;;1;271,96;https://www.bergfreunde.es/hanwag-tatra-ii-gtx-botas-de-trekking/;339,95;09/12/2026;1
 Hanwag Tatra II GTX;Amazon.es;;;1;;https://www.amazon.es/s?k=Hanwag+Tatra+II+GTX;;;0
-La Sportiva Nepal Cube GTX;Bergfreunde.es;;;1;506,80;https://www.bergfreunde.es/la-sportiva-nepal-cube-gtx-botas-alta-montana/;544,95;16/11/2026;0
+La Sportiva Nepal Cube GTX;Bergfreunde.es;;;1;506,80;https://www.bergfreunde.es/la-sportiva-nepal-cube-gtx-botas-alta-montana/;544,95;16/11/2026;1
 La Sportiva Nepal Cube GTX;Deporvillage;;;1;;https://www.deporvillage.com/botas-la-sportiva-nepal-cube-gore-tex;;;0
-La Sportiva Nepal Cube GTX;Forum Sport;;;1;384,99;https://www.forumsport.com/es-es/la-sportiva-bota-montana-cuero-hombre-nepal-cube-gtx-zfms058y00y00-1000569071-p;549,99;09/12/2026;1
+La Sportiva Nepal Cube GTX;Forum Sport;;;0;384,99;https://www.forumsport.com/es-es/la-sportiva-bota-montana-cuero-hombre-nepal-cube-gtx-zfms058y00y00-1000569071-p;549,99;09/12/2026;0
 La Sportiva Nepal Cube GTX;Amazon.es;;;1;;https://www.amazon.es/Sportiva-Nepal-monta%C3%B1a-Unisex-Adulto/dp/B0CH68TSF6;;;0
-La Sportiva Ultra Raptor 3 Mid GTX;Bergfreunde.es;;;1;163,96;https://www.bergfreunde.es/la-sportiva-ultra-raptor-3-mid-gtx-botas-de-trekking/;199,95;24/11/2026;1
+La Sportiva Ultra Raptor 3 Mid GTX;Bergfreunde.es;;;1;165,96;https://www.bergfreunde.es/la-sportiva-ultra-raptor-3-mid-gtx-botas-de-trekking/;199,95;24/11/2026;1
 Garmin Instinct 3 AMOLED 45 mm;Garmin.com (ES);;;1;349,99;https://www.garmin.com/es-ES/p/1140716;;;0
 Garmin Instinct 3 AMOLED 45 mm;Amazon.es;;;1;;https://www.amazon.es/Garmin-inteligente-Resistente-Aplicaciones-Monitorizaci%C3%B3n/dp/B0DSC8JF59;;;0
 Garmin Instinct 3 AMOLED 45 mm;Forum Sport;;;1;299,99;https://www.forumsport.com/es-es/garmin-pulsometros-con-gps-instinct-3-45mm-amoled-black-bezel-wi-010-02936-00-1001057758-p;349,99;10/12/2026;1
@@ -40,7 +40,7 @@ Garmin Fenix 8 AMOLED 47 mm;Garmin.com (ES);;;1;799,99;https://www.garmin.com/es
 Garmin Fenix 8 AMOLED 47 mm;Amazon.es;;;1;;https://www.amazon.es/s?k=Garmin+fenix+8+AMOLED+47+mm;;;0
 Garmin Fenix 8 AMOLED 47 mm;Deporvillage;;;1;;https://www.deporvillage.com/garmin-fenix-8-amoled-zafiro-47-mm;;;0
 Garmin Fenix 8 AMOLED 47 mm;Forum Sport;;;0;809,99;https://www.forumsport.com/es-es/garmin-pulsometros-con-gps-fenix-8-47mmamoledsaphtibaregrphts-010-02904-11-1001033958-p;899,99;12/12/2026;0
-Suunto Vertical 2;Forum Sport;;;0;599,00;https://www.forumsport.com/es-es/suunto-pulsometros-con-gps-suunto-vertical-2-arctic-gray-ss051205000-1001090916-p;;;1
+Suunto Vertical 2;Forum Sport;;;1;599,00;https://www.forumsport.com/es-es/suunto-pulsometros-con-gps-suunto-vertical-2-arctic-gray-ss051205000-1001090916-p;;;1
 Suunto Vertical 2;Deporvillage;;;1;;https://www.deporvillage.com/suunto-vertical-2;;;0
 Suunto Vertical 2;Amazon.es;;;1;;https://www.amazon.es/s?k=Suunto+Vertical+2;;;0
 Suunto Vertical 2;Suunto.com;;;1;;https://www.suunto.com/es-es/;;;0
@@ -55,20 +55,20 @@ Insta360 X5;Amazon.es;;;1;;https://www.amazon.es/s?k=Insta360+X5;;;0
 GoPro HERO13 Black;Deporvillage;;;1;399,99;https://www.deporvillage.com/pack-gopro-hero13;;;1
 GoPro HERO13 Black;Amazon.es;;;1;;https://www.amazon.es/GoPro-HERO13-Black-Resistente-compatibilidad/dp/B0DCQVQDQ7;;;0
 GoPro HERO13 Black;GoPro.com;;;1;;https://gopro.com/es/es/shop/cameras/hero13-black/CHDHX-131-master.html;;;0
-Insta360 Ace Pro 2;Insta360 (tienda oficial);;;1;319,00;https://www.insta360.com/product/insta360-acepro2;449,99;12/12/2026;1
+Insta360 Ace Pro 2;Insta360 (tienda oficial);;;1;319,00;https://www.insta360.com/product/insta360-acepro2;469,99;12/12/2026;1
 Insta360 Ace Pro 2;Amazon.es;;;1;;https://www.amazon.es/Insta360-Ace-Pro-Paquete-Est%C3%A1ndar/dp/B0DHD6SFJB;;;0
-DJI Mini 5 Pro Fly More Combo;Amazon.es;;;1;979,00;https://www.amazon.es/DJI-activaci%C3%B3n-autom%C3%A1tica-Certificado-principiantes/dp/B0FKGSKZ1G;1129,00;12/12/2026;1
+DJI Mini 5 Pro Fly More Combo;Amazon.es;;;1;979,00;https://www.amazon.es/DJI-activaci%C3%B3n-autom%C3%A1tica-Certificado-principiantes/dp/B0FKGSKZ1G;1129,00;15/12/2026;1
 DJI Mini 5 Pro Fly More Combo;DJI Store;;;1;999,00;https://store.dji.com/es/product/dji-mini-5-pro;;;0
 DJI Mini 4 Pro Fly More Combo;Amazon.es;;;1;899,00;https://www.amazon.es/DJI-Mini-DJI-RC-pantalla-bater%C3%ADas-adicionales/dp/B0CFF4RYDM;;;1
 DJI Mini 4 Pro Fly More Combo;DJI Store;;;0;959,00;https://store.dji.com/es/product/dji-mini-4-pro;;;0
 DJI Air 3S Fly More Combo;Amazon.es;;;1;1599,00;https://amazon.es/DJI-Accesorios-Vers%C3%A1tiles-Teleobjetivo-Omnidireccional/dp/B0DRJ1XBBS;;;0
 DJI Air 3S Fly More Combo;DJI Store;;;1;1399,00;https://store.dji.com/es/product/dji-air-3s;;;1
 Potensic Atom 2 Fly More Combo;Amazon.es;;;1;399,00;https://www.amazon.es/Potensic-Transmisi%C3%B3n-Seguimiento-Grabaci%C3%B3n-QuickShots/dp/B0DK96YNS1;;;1
-Sea to Summit Spark -9 °C;Bergfreunde.es;;;0;395,96;https://www.bergfreunde.es/sea-to-summit-spark-9-c-down-sleeping-bag-saco-de-dormir-de-plumas/;549,95;09/12/2026;1
+Sea to Summit Spark -9 °C;Bergfreunde.es;;;0;395,96;https://www.bergfreunde.es/sea-to-summit-spark-9-c-down-sleeping-bag-saco-de-dormir-de-plumas/;;;1
 Sea to Summit Spark -9 °C;Deporvillage;;;1;;https://www.deporvillage.com/saco-de-dormir-sea-to-summit-spark-9c-regular;;;0
 Sea to Summit Spark -9 °C;Amazon.es;;;1;;https://www.amazon.es/s?k=Sea+to+Summit+Spark+-9;;;0
 Western Mountaineering VersaLite;Bergfreunde.es;;;1;651,95;https://www.bergfreunde.es/western-mountaineering-versalite-saco-de-dormir-de-plumas/;;;1
-Mountain Equipment Helium 600;Bergfreunde.es;;;1;386,35;https://www.bergfreunde.es/mountain-equipment-helium-600-saco-de-dormir-de-plumas/;419,95;16/11/2026;1
+Mountain Equipment Helium 600;Bergfreunde.es;;;0;386,35;https://www.bergfreunde.es/mountain-equipment-helium-600-saco-de-dormir-de-plumas/;419,95;16/11/2026;1
 Mountain Equipment Helium 600;Amazon.es;;;1;;https://www.amazon.es/s?k=Mountain+Equipment+Helium+600;;;0
 Pajak Core 400;Bergfreunde.es;;;0;275,67;https://www.bergfreunde.es/pajak-core-400-saco-de-dormir-de-plumas-bf-1/;348,95;16/11/2026;1
 Leki Makalu FX Carbon;Bergfreunde.es;;;1;175,46;https://www.bergfreunde.es/leki-makalu-fx-carbon-bastones-de-trekking/;194,95;16/11/2026;1
@@ -77,11 +77,11 @@ Leki Makalu FX Carbon;Forum Sport;;;1;;https://www.forumsport.com/es-es/leki-bas
 Leki Makalu FX Carbon;Amazon.es;;;1;;https://www.amazon.es/s?k=Leki+Makalu+FX+Carbon;;;0
 Black Diamond Distance Carbon Z;Bergfreunde.es;;;1;124,76;https://www.bergfreunde.es/black-diamond-distance-carbon-z-poles-bastones-de-trail-running/;159,95;16/11/2026;1
 Black Diamond Distance Carbon Z;Deporvillage;;;1;;https://www.deporvillage.com/bastones-black-diamond-distance-carbon-z-par;;;0
-Black Diamond Distance Carbon Z;Forum Sport;;;1;159,99;https://www.forumsport.com/es-es/black-diamond-baston-trail-distance-carbon-z-poles-bd112554-1001066742-p;;;0
+Black Diamond Distance Carbon Z;Forum Sport;;;0;159,99;https://www.forumsport.com/es-es/black-diamond-baston-trail-distance-carbon-z-poles-bd112554-1001066742-p;;;0
 Black Diamond Distance Carbon Z;Amazon.es;;;1;;https://www.amazon.es/s?k=Black+Diamond+Distance+Carbon+Z;;;0
 Komperdell Speed Trail Carbon;Bergfreunde.es;;;1;92,97;https://www.bergfreunde.es/komperdell-speed-trail-carbon-bastones-de-trekking/;149,95;16/11/2026;1
 Komperdell Speed Trail Carbon;Amazon.es;;;1;;https://www.amazon.es/s?k=Komperdell+Speed+Trail+Carbon;;;0
-Leki Makalu FX Carbon AS;Bergfreunde.es;;;0;153,71;https://www.bergfreunde.es/leki-makalu-fx-carbon-as-bastones-de-trekking/;168,06;12/12/2026;1
+Leki Makalu FX Carbon AS;Bergfreunde.es;;;0;153,71;https://www.bergfreunde.es/leki-makalu-fx-carbon-as-bastones-de-trekking/;204,95;12/12/2026;1
 Leki Makalu FX Carbon AS;Deporvillage;;;1;;https://www.deporvillage.com/bastones-leki-makalu-fx-carbon-as-par;;;0
 Leki Makalu FX Carbon AS;Forum Sport;;;1;209,99;https://www.forumsport.com/es-es/leki-baston-travesia-montana-par-makalu-fx-carbon-as-110-130-65220631-1000795938-p;;;0
 Leki Makalu FX Carbon AS;Amazon.es;;;1;;https://www.amazon.es/s?k=Leki+Makalu+FX+Carbon+AS;;;0
@@ -90,7 +90,7 @@ Hoka Speedgoat 7;Forum Sport;;;0;143,99;https://www.forumsport.com/es-es/hoka-za
 Hoka Speedgoat 7;Deporvillage;;;1;;https://www.deporvillage.com/zapatillas-trail-running:hoka:hombre;;;0
 Hoka Speedgoat 7;Amazon.es;;;1;;https://www.amazon.es/s?k=Hoka+Speedgoat+7+hombre;;;0
 Salomon Speedcross 6;Bergfreunde.es;;;1;107,96;https://www.bergfreunde.es/salomon-speedcross-6-zapatillas-de-trail-running/;149,95;10/12/2026;1
-Salomon Speedcross 6;Forum Sport;;;0;104,99;https://www.forumsport.com/es-es/salomon-zapatillas-trail-hombre-speedcross-6-l47581500-1000995929-p;149,99;11/12/2026;0
+Salomon Speedcross 6;Forum Sport;;;0;102,89;https://www.forumsport.com/es-es/salomon-zapatillas-trail-hombre-speedcross-6-l47581500-1000995929-p;149,99;11/12/2026;0
 Salomon Speedcross 6;Deporvillage;;;1;;https://www.deporvillage.com/zapatillas-salomon-speedcross-6-gris-oscuro-verde;;;0
 Salomon Speedcross 6;Amazon.es;;;1;;https://www.amazon.es/SALOMON-Speedcross-6-Sneaker-Hombre/dp/B0CGJDXXC6;;;0
 La Sportiva Bushido III;Bergfreunde.es;;;1;136,46;https://www.bergfreunde.es/la-sportiva-bushido-iii-zapatillas-de-trail-running/;174,95;09/12/2026;1
@@ -98,7 +98,7 @@ La Sportiva Bushido III;Deporvillage;;;1;;https://www.deporvillage.com/zapatilla
 La Sportiva Bushido III;Amazon.es;;;1;;https://www.amazon.es/SPORTIVA-Bushido-III-Zapatillas-Hombre/dp/B0CY3VKPBV;;;0
 Brooks Cascadia 18;Amazon.es;;;1;150,00;https://www.amazon.es/Brooks-Cascadia-18-Zapatillas-Hombre/dp/B0CZ14MR5Z;;;1
 Brooks Cascadia 18;Deporvillage;;;1;;https://www.deporvillage.com/zapatillas-brooks-cascadia-18-medium;;;0
-Altra Lone Peak 9+;Bergfreunde.es;;;1;109,46;https://www.bergfreunde.es/altra-lone-peak-9-zapatillas-de-trail-running/;149,95;09/12/2026;1
+Altra Lone Peak 9+;Bergfreunde.es;;;1;116,96;https://www.bergfreunde.es/altra-lone-peak-9-zapatillas-de-trail-running/;149,95;09/12/2026;1
 Altra Lone Peak 9+;Deporvillage;;;1;;https://www.deporvillage.com/zapatillas-altra-lone-peak-9;;;0
 Altra Lone Peak 9+;Amazon.es;;;1;;https://www.amazon.es/ALTRA-Hombres-Zapatillas-Correr-Zapatilla/dp/B0FHFCVV16;;;0
 Osprey Talon 22;Bergfreunde.es;;;1;132,95;https://www.bergfreunde.es/osprey-talon-22-mochila-de-senderismo/;139,95;16/11/2026;1
@@ -123,7 +123,7 @@ Petzl Nao RL;Amazon.es;;;1;;https://www.amazon.es/s?k=Petzl+Nao+RL;;;0
 Black Diamond Distance LT 1100;Bergfreunde.es;;;1;104,45;https://www.bergfreunde.es/black-diamond-distance-lt-1100-headlamp-linterna-frontal/;109,95;16/11/2026;1
 Black Diamond Distance LT 1100;Deporvillage;;;1;;https://www.deporvillage.com/luz-frontal-black-diamond-distance-lt-1100;;;0
 Black Diamond Distance LT 1100;Amazon.es;;;1;;https://www.amazon.es/s?k=Black+Diamond+Distance+LT+1100;;;0
-Petzl Actik Core;Bergfreunde.es;;;1;68,76;https://www.bergfreunde.es/petzl-headlamp-actik-core-linterna-frontal/;79,95;09/12/2026;0
+Petzl Actik Core;Bergfreunde.es;;;0;68,76;https://www.bergfreunde.es/petzl-headlamp-actik-core-linterna-frontal/;79,95;09/12/2026;0
 Petzl Actik Core;Deporvillage;;;1;;https://www.deporvillage.com/luz-frontal-petzl-actik-core;;;0
 Petzl Actik Core;Forum Sport;;;1;61,76;https://www.forumsport.com/es-es/petzl-frontal-actik-core-e065aa03-1000831037-p;79,99;11/12/2026;1
 Petzl Actik Core;Amazon.es;;;1;;https://www.amazon.es/s?k=Petzl+Actik+Core;;;0
@@ -154,7 +154,7 @@ Hyperlite Mountain Gear Southwest 55;Hyperlite Mountain Gear (web oficial);;;1;;
 Helinox Chair One;Bergfreunde.es;;;1;98,96;https://www.bergfreunde.es/helinox-chair-one-silla-de-camping/;109,95;09/12/2026;1
 Helinox Chair One;Amazon.es;;;1;;https://www.amazon.es/s?k=Helinox+Chair+One;;;0
 Helinox Chair Zero;Amazon.es;;;1;150,00;https://www.amazon.es/Helinox-Chair-Zero-Taburetes-plegables/dp/B01M07GTOE;;;1
-Helinox Chair Zero;Bergfreunde.es;;;1;157,46;https://www.bergfreunde.es/helinox-chair-zero-l-silla-de-camping/;174,95;09/12/2026;0
+Helinox Chair Zero;Bergfreunde.es;;;0;174,95;https://www.bergfreunde.es/helinox-chair-zero-l-silla-de-camping/;;;0
 Nemo Moonlite Elite Reclining Chair;Bergfreunde.es;;;1;172,16;https://www.bergfreunde.es/nemo-moonlite-elite-reclining-camp-chair-silla-de-camping/;209,95;16/11/2026;1
 Nemo Moonlite Elite Reclining Chair;Amazon.es;;;1;;https://www.amazon.es/s?k=Nemo+Moonlite+Elite;;;0
 Big Agnes Skyline UL Chair;Bergfreunde.es;;;1;119,96;https://www.bergfreunde.es/big-agnes-skyline-ul-chair-silla-de-camping/;149,95;09/12/2026;1
