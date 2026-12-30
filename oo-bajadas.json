@@ -1,0 +1,25 @@
+{
+ "generado": "2026-12-30",
+ "productos": [
+  {
+   "id": "insta360-ace-pro-2",
+   "producto": "Insta360 Ace Pro 2",
+   "categoria": "camaras-de-accion",
+   "tienda": "Insta360 (tienda oficial)",
+   "precio": 319.0,
+   "antes": 469.99,
+   "pct": 32,
+   "desde": "2026-12-12"
+  },
+  {
+   "id": "insta360-x5",
+   "producto": "Insta360 X5",
+   "categoria": "camaras-de-accion",
+   "tienda": "Insta360 (tienda oficial)",
+   "precio": 439.0,
+   "antes": 589.99,
+   "pct": 26,
+   "desde": "2026-12-11"
+  }
+ ]
+}
