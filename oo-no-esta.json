@@ -1,0 +1,765 @@
+{
+ "generado": "2026-12-30",
+ "textos": {
+  "titulo": {
+   "es": "¿No ves el que buscabas?",
+   "en": "Can't see the one you were looking for?",
+   "de": "Nicht dabei, was du suchst?",
+   "fr": "Tu ne vois pas celui que tu cherchais ?",
+   "it": "Non vedi quello che cercavi?"
+  },
+  "sub": {
+   "es": "Qué ha salido, qué no ha entrado y por qué",
+   "en": "What has left, what didn't make it and why",
+   "de": "Was herausgefallen ist, was es nicht geschafft hat und warum",
+   "fr": "Ce qui est sorti, ce qui n'est pas entré et pourquoi",
+   "it": "Cosa è uscito, cosa non è entrato e perché"
+  },
+  "g_salio": {
+   "es": "Han salido de la selección",
+   "en": "No longer in the selection",
+   "de": "Nicht mehr in der Auswahl",
+   "fr": "Sortis de la sélection",
+   "it": "Usciti dalla selezione"
+  },
+  "g_agotado": {
+   "es": "Agotados ahora",
+   "en": "Sold out right now",
+   "de": "Derzeit ausverkauft",
+   "fr": "Épuisés en ce moment",
+   "it": "Esauriti al momento"
+  },
+  "g_espera": {
+   "es": "En espera",
+   "en": "On hold",
+   "de": "In Wartestellung",
+   "fr": "En attente",
+   "it": "In attesa"
+  },
+  "g_no_entra": {
+   "es": "Los hemos estudiado y no entran",
+   "en": "We studied them and they don't make it",
+   "de": "Geprüft und nicht aufgenommen",
+   "fr": "Étudiés et non retenus",
+   "it": "Li abbiamo studiati e non entrano"
+  },
+  "b_sustituto": {
+   "es": "Ver su sustituto",
+   "en": "See its replacement",
+   "de": "Nachfolger ansehen",
+   "fr": "Voir son remplaçant",
+   "it": "Vedi il sostituto"
+  },
+  "b_vuelve": {
+   "es": "Avísame cuando vuelva",
+   "en": "Tell me when it's back",
+   "de": "Benachrichtige mich, wenn es wieder da ist",
+   "fr": "Préviens-moi quand il revient",
+   "it": "Avvisami quando torna"
+  },
+  "b_entra": {
+   "es": "Avísame si entra",
+   "en": "Tell me if it makes it in",
+   "de": "Benachrichtige mich, wenn es aufgenommen wird",
+   "fr": "Préviens-moi s'il entre",
+   "it": "Avvisami se entra"
+  },
+  "t_agotado": {
+   "es": "Agotado en las tiendas donde lo comprobamos, al menos desde el {fecha}",
+   "en": "Sold out in the shops we check, since at least {fecha}",
+   "de": "In den von uns geprüften Shops ausverkauft, mindestens seit dem {fecha}",
+   "fr": "Épuisé dans les boutiques que nous vérifions, au moins depuis le {fecha}",
+   "it": "Esaurito nei negozi che controlliamo, almeno dal {fecha}"
+  },
+  "pie": {
+   "es": "Datos comprobados el {fecha}",
+   "en": "Data checked on {fecha}",
+   "de": "Daten geprüft am {fecha}",
+   "fr": "Données vérifiées le {fecha}",
+   "it": "Dati verificati il {fecha}"
+  },
+  "pie_rango": {
+   "es": "Datos comprobados entre el {desde} y el {hasta}",
+   "en": "Data checked between {desde} and {hasta}",
+   "de": "Daten geprüft zwischen dem {desde} und dem {hasta}",
+   "fr": "Données vérifiées entre le {desde} et le {hasta}",
+   "it": "Dati verificati tra il {desde} e il {hasta}"
+  }
+ },
+ "categorias": {
+  "relojes-gps": [
+   {
+    "grupo": "no_entra",
+    "id": "garmin-enduro-4",
+    "modelo": "Garmin Enduro 4",
+    "motivo": {
+     "es": "Cuesta 899,99 € (30/12/2026). Con la máxima precisión y sin sol aguanta 60 h; el Suunto Vertical 2, 65 h.",
+     "en": "It costs €899.99 (30/12/2026). At maximum accuracy and without sun it lasts 60 h; the Suunto Vertical 2, 65 h.",
+     "de": "Sie kostet 899,99 € (30.12.2026). Mit höchster Genauigkeit und ohne Sonne hält sie 60 h durch, die Suunto Vertical 2 dagegen 65 h.",
+     "fr": "Elle coûte 899,99 € (30/12/2026). En précision maximale et sans soleil, elle tient 60 h ; la Suunto Vertical 2, 65 h.",
+     "it": "Costa 899,99 € (30/12/2026). Alla massima precisione e senza sole dura 60 h; il Suunto Vertical 2, 65 h."
+    },
+    "enlace": "suunto-vertical-2",
+    "requiere": "",
+    "alerta": "entra",
+    "comprobado": "30/12/2026"
+   },
+   {
+    "grupo": "no_entra",
+    "id": "garmin-fenix-9",
+    "modelo": {
+     "es": "Garmin Fenix 9 y 9 Pro",
+     "en": "Garmin Fenix 9 and 9 Pro",
+     "de": "Garmin Fenix 9 und 9 Pro",
+     "fr": "Garmin Fenix 9 et 9 Pro",
+     "it": "Garmin Fenix 9 e 9 Pro"
+    },
+    "motivo": {
+     "es": "La generación nueva queda algo por debajo del Fenix 8 en nota: 9,0 y 9,2, frente a 9,4.",
+     "en": "The new generation scores slightly below the Fenix 8: 9.0 and 9.2, against 9.4.",
+     "de": "Die neue Generation liegt in der Note etwas unter der Fenix 8: 9,0 und 9,2 gegenüber 9,4.",
+     "fr": "La nouvelle génération obtient une note un peu inférieure à celle de la Fenix 8 : 9,0 et 9,2, contre 9,4.",
+     "it": "La nuova generazione ha un voto leggermente inferiore al Fenix 8: 9,0 e 9,2, contro 9,4."
+    },
+    "enlace": "garmin-fenix-8-amoled-47-mm",
+    "requiere": "",
+    "alerta": "entra",
+    "comprobado": "25/12/2026"
+   },
+   {
+    "grupo": "espera",
+    "id": "coros-vertix-4",
+    "modelo": "COROS Vertix 4",
+    "motivo": {
+     "es": "Saca buena nota (9,2), pero es muy reciente y aún lo venden pocas tiendas que envíen a España.",
+     "en": "It scores well (9.2), but it is very recent and few shops that ship to Spain sell it yet.",
+     "de": "Sie erzielt eine gute Note (9,2), ist aber ganz neu und bisher nur bei wenigen Shops erhältlich, die nach Spanien liefern.",
+     "fr": "Elle obtient une bonne note (9,2), mais elle est très récente et peu de boutiques livrant en Espagne la vendent pour l'instant.",
+     "it": "Ha un buon voto (9,2), ma è molto recente e per ora lo vendono pochi negozi che spediscono in Spagna."
+    },
+    "enlace": "coros-vertix-2s",
+    "requiere": "",
+    "alerta": "entra",
+    "comprobado": "25/12/2026"
+   },
+   {
+    "grupo": "no_entra",
+    "id": "apple-watch-ultra-3",
+    "modelo": "Apple Watch Ultra 3",
+    "motivo": {
+     "es": "Excelente reloj para el día a día. Con 42 h de batería se queda corto para una travesía de varios días.",
+     "en": "An excellent everyday watch. With 42 h of battery life, it falls short for a multi-day trek.",
+     "de": "Eine hervorragende Uhr für den Alltag. Mit 42 h Akkulaufzeit reicht sie für eine mehrtägige Tour nicht aus.",
+     "fr": "Excellente montre au quotidien. Avec 42 h d'autonomie, elle est trop juste pour un trek de plusieurs jours.",
+     "it": "Ottimo orologio per tutti i giorni. Con 42 h di autonomia è insufficiente per un trekking di più giorni."
+    },
+    "enlace": "",
+    "requiere": "",
+    "alerta": "entra",
+    "comprobado": "28/12/2026"
+   }
+  ],
+  "frontales": [
+   {
+    "grupo": "espera",
+    "id": "nitecore-nu45",
+    "modelo": "Nitecore NU45",
+    "motivo": {
+     "es": "Su nota (9,2) supera a los nuestros. Solo lo hemos encontrado en una tienda, y pedimos dos con existencias.",
+     "en": "Its score (9.2) beats ours. We have only found it in one shop, and we require two with stock.",
+     "de": "Ihre Note (9,2) liegt über der unserer Lampen. Wir haben sie nur in einem Shop gefunden und verlangen zwei mit Bestand.",
+     "fr": "Sa note (9,2) dépasse celle des nôtres. Nous ne l'avons trouvée que dans une boutique, et nous en exigeons deux avec du stock.",
+     "it": "Il suo voto (9,2) supera quello delle nostre. L'abbiamo trovata in un solo negozio e ne chiediamo due con disponibilità."
+    },
+    "enlace": "",
+    "requiere": "",
+    "alerta": "entra",
+    "comprobado": "25/12/2026"
+   },
+   {
+    "grupo": "espera",
+    "id": "ledlenser-hf8r-core",
+    "modelo": "Ledlenser HF8R Core",
+    "motivo": {
+     "es": "Muy buena nota (8,9). A 30/12/2026 solo hemos podido confirmar existencias en una tienda, y pedimos dos.",
+     "en": "A very good score (8.9). As of 30/12/2026 we have only been able to confirm stock in one shop, and we require two.",
+     "de": "Sehr gute Note (8,9). Stand 30.12.2026 konnten wir den Bestand nur in einem Shop bestätigen, und wir verlangen zwei.",
+     "fr": "Très bonne note (8,9). Au 30/12/2026, nous n'avons pu confirmer du stock que dans une boutique, et nous en exigeons deux.",
+     "it": "Ottimo voto (8,9). Al 30/12/2026 abbiamo potuto confermare la disponibilità in un solo negozio e ne chiediamo due."
+    },
+    "enlace": "petzl-nao-rl",
+    "requiere": "",
+    "alerta": "entra",
+    "comprobado": "30/12/2026"
+   },
+   {
+    "grupo": "no_entra",
+    "id": "fenix-hm65r-t-v2",
+    "modelo": "Fenix HM65R-T V2.0",
+    "motivo": {
+     "es": "Empata en nota con el Black Diamond Distance LT 1100, para el mismo uso y con unos 30 g más.",
+     "en": "It ties on score with the Black Diamond Distance LT 1100, for the same use and about 30 g heavier.",
+     "de": "Gleiche Note wie die Black Diamond Distance LT 1100, für denselben Einsatz und mit rund 30 g mehr.",
+     "fr": "Même note que la Black Diamond Distance LT 1100, pour le même usage et avec environ 30 g de plus.",
+     "it": "Stesso voto della Black Diamond Distance LT 1100, per lo stesso uso e con circa 30 g in più."
+    },
+    "enlace": "black-diamond-distance-lt-1100",
+    "requiere": "",
+    "alerta": "entra",
+    "comprobado": "25/12/2026"
+   },
+   {
+    "grupo": "no_entra",
+    "id": "petzl-iko-core",
+    "modelo": "Petzl Iko Core",
+    "motivo": {
+     "es": "Pesa 9 g menos que el Actik Core, pero da menos luz: 500 lúmenes, frente a 625.",
+     "en": "It weighs 9 g less than the Actik Core but gives less light: 500 lumens, against 625.",
+     "de": "Sie wiegt 9 g weniger als die Actik Core, leuchtet aber schwächer: 500 Lumen gegenüber 625.",
+     "fr": "Elle pèse 9 g de moins que l'Actik Core, mais éclaire moins : 500 lumens, contre 625.",
+     "it": "Pesa 9 g in meno della Actik Core, ma fa meno luce: 500 lumen, contro 625."
+    },
+    "enlace": "petzl-actik-core",
+    "requiere": "",
+    "alerta": "entra",
+    "comprobado": "25/12/2026"
+   }
+  ],
+  "bastones": [
+   {
+    "grupo": "espera",
+    "id": "leki-sherpa-fx-carbon-strong",
+    "modelo": "Leki Sherpa FX Carbon Strong",
+    "motivo": {
+     "es": "El más robusto de los que hemos estudiado. Está agotado o sin confirmar en las tres tiendas que miramos.",
+     "en": "The sturdiest of those we have studied. It is sold out or unconfirmed in the three shops we checked.",
+     "de": "Der robusteste von allen, die wir untersucht haben. In den drei geprüften Shops ist er ausverkauft oder der Bestand nicht bestätigt.",
+     "fr": "Le plus robuste de ceux que nous avons étudiés. Il est épuisé ou non confirmé dans les trois boutiques consultées.",
+     "it": "Il più robusto tra quelli che abbiamo studiato. È esaurito o non confermato nei tre negozi che abbiamo controllato."
+    },
+    "enlace": "",
+    "requiere": "",
+    "alerta": "entra",
+    "comprobado": "30/12/2026"
+   },
+   {
+    "grupo": "espera",
+    "id": "leki-black-series-fx-carbon",
+    "modelo": "Leki Black Series FX Carbon",
+    "motivo": {
+     "es": "Tiene una de las mejores notas (9,4), pero Leki España lo da como no disponible.",
+     "en": "It has one of the best scores (9.4), but Leki Spain lists it as unavailable.",
+     "de": "Er hat eine der besten Noten (9,4), doch Leki Spanien führt ihn als nicht verfügbar.",
+     "fr": "Il a l'une des meilleures notes (9,4), mais Leki Espagne l'indique comme non disponible.",
+     "it": "Ha uno dei voti migliori (9,4), ma Leki Spagna lo dà come non disponibile."
+    },
+    "enlace": "",
+    "requiere": "",
+    "alerta": "entra",
+    "comprobado": "25/12/2026"
+   },
+   {
+    "grupo": "no_entra",
+    "id": "black-diamond-distance-carbon-flz",
+    "modelo": "Black Diamond Distance Carbon FLZ",
+    "motivo": {
+     "es": "Misma nota y mismo uso que el Distance Carbon Z, con 56 g más el par a cambio de poder regular la altura.",
+     "en": "Same score and same use as the Distance Carbon Z, with 56 g more per pair in exchange for adjustable length.",
+     "de": "Gleiche Note und gleicher Einsatz wie der Distance Carbon Z, mit 56 g mehr pro Paar, dafür höhenverstellbar.",
+     "fr": "Même note et même usage que le Distance Carbon Z, avec 56 g de plus la paire en échange d'une hauteur réglable.",
+     "it": "Stesso voto e stesso uso del Distance Carbon Z, con 56 g in più al paio in cambio dell'altezza regolabile."
+    },
+    "enlace": "black-diamond-distance-carbon-z",
+    "requiere": "",
+    "alerta": "entra",
+    "comprobado": "25/12/2026"
+   }
+  ],
+  "camaras-de-accion": [
+   {
+    "grupo": "espera",
+    "id": "insta360-ace-pro-3",
+    "modelo": "Insta360 Ace Pro 3",
+    "motivo": {
+     "es": "De momento solo se vende en China. La revisaremos cuando llegue a España.",
+     "en": "For now it is only sold in China. We will review it when it reaches Spain.",
+     "de": "Bisher wird sie nur in China verkauft. Wir prüfen sie, sobald sie nach Spanien kommt.",
+     "fr": "Pour l'instant, elle n'est vendue qu'en Chine. Nous l'étudierons quand elle arrivera en Espagne.",
+     "it": "Per ora si vende solo in Cina. La valuteremo quando arriverà in Spagna."
+    },
+    "enlace": "insta360-ace-pro-2",
+    "requiere": "",
+    "alerta": "entra",
+    "comprobado": "25/12/2026"
+   }
+  ],
+  "drones": [
+   {
+    "grupo": "no_entra",
+    "id": "dji-mavic-4-pro",
+    "modelo": "DJI Mavic 4 Pro",
+    "motivo": {
+     "es": "La mejor cámara que hemos estudiado en un dron. Pesa 1.063 g y es de clase C2: más carga en la mochila y más límites para volar.",
+     "en": "The best camera we have studied on a drone. It weighs 1,063 g and is class C2: more load in the pack and more flying limits.",
+     "de": "Die beste Kamera, die wir bei einer Drohne untersucht haben. Sie wiegt 1.063 g und gehört zur Klasse C2: mehr Last im Rucksack und mehr Flugbeschränkungen.",
+     "fr": "La meilleure caméra que nous ayons étudiée sur un drone. Il pèse 1 063 g et relève de la classe C2 : plus de charge dans le sac et plus de limites de vol.",
+     "it": "La migliore fotocamera che abbiamo studiato su un drone. Pesa 1.063 g ed è di classe C2: più carico nello zaino e più limiti di volo."
+    },
+    "enlace": "dji-air-3s-fly-more-combo",
+    "requiere": "",
+    "alerta": "entra",
+    "comprobado": "25/12/2026"
+   },
+   {
+    "grupo": "no_entra",
+    "id": "dji-flip",
+    "modelo": "DJI Flip",
+    "motivo": {
+     "es": "Solo detecta obstáculos hacia delante y hacia abajo. Para volar cerca de árboles y paredes, preferimos uno que los vea por todos lados.",
+     "en": "It only detects obstacles ahead and below. For flying near trees and rock faces, we prefer one that sees them on every side.",
+     "de": "Sie erkennt Hindernisse nur nach vorn und nach unten. Für Flüge nahe an Bäumen und Felswänden bevorzugen wir eine, die sie rundum sieht.",
+     "fr": "Il ne détecte les obstacles que devant et dessous. Pour voler près des arbres et des parois, nous en préférons un qui les voit de tous les côtés.",
+     "it": "Rileva gli ostacoli solo davanti e sotto. Per volare vicino ad alberi e pareti preferiamo un drone che li veda da ogni lato."
+    },
+    "enlace": "dji-mini-5-pro-fly-more-combo",
+    "requiere": "",
+    "alerta": "entra",
+    "comprobado": "25/12/2026"
+   },
+   {
+    "grupo": "no_entra",
+    "id": "dji-neo-2",
+    "modelo": "DJI Neo 2",
+    "motivo": {
+     "es": "Pensado para grabarte de cerca: 19 minutos de vuelo y, sin mando, 500 m de alcance.",
+     "en": "Designed to film you up close: 19 minutes of flight and, without a controller, a range of 500 m.",
+     "de": "Dafür gedacht, dich aus der Nähe zu filmen: 19 Minuten Flugzeit und ohne Fernsteuerung 500 m Reichweite.",
+     "fr": "Pensé pour te filmer de près : 19 minutes de vol et, sans radiocommande, 500 m de portée.",
+     "it": "Pensato per riprenderti da vicino: 19 minuti di volo e, senza radiocomando, 500 m di portata."
+    },
+    "enlace": "",
+    "requiere": "",
+    "alerta": "entra",
+    "comprobado": "25/12/2026"
+   }
+  ],
+  "chaquetas-impermeables": [
+   {
+    "grupo": "no_entra",
+    "id": "arcteryx-alpha-sv-jacket",
+    "modelo": "Arc'teryx Alpha SV",
+    "motivo": {
+     "es": "Cuesta 899,95 € (30/12/2026) y no supera a la Beta AR en ninguno de los cinco atributos que puntuamos.",
+     "en": "It costs €899.95 (30/12/2026) and does not beat the Beta AR on any of the five attributes we score.",
+     "de": "Sie kostet 899,95 € (30.12.2026) und übertrifft die Beta AR in keinem der fünf Merkmale, die wir bewerten.",
+     "fr": "Elle coûte 899,95 € (30/12/2026) et ne dépasse la Beta AR sur aucun des cinq critères que nous notons.",
+     "it": "Costa 899,95 € (30/12/2026) e non supera la Beta AR in nessuno dei cinque attributi che valutiamo."
+    },
+    "enlace": "arcteryx-beta-ar-jacket",
+    "requiere": "",
+    "alerta": "entra",
+    "comprobado": "30/12/2026"
+   },
+   {
+    "grupo": "no_entra",
+    "id": "norrona-trollveggen-gtx-pro-light",
+    "modelo": "Norrøna Trollveggen Gore-Tex Pro Light",
+    "motivo": {
+     "es": "La que más se acerca a la Beta AR (9,2 frente a 9,3). Está cortada para escalar y no lleva bolsillos para las manos.",
+     "en": "The closest to the Beta AR (9.2 against 9.3). It is cut for climbing and has no hand pockets.",
+     "de": "Sie kommt der Beta AR am nächsten (9,2 gegenüber 9,3). Sie ist fürs Klettern geschnitten und hat keine Handtaschen.",
+     "fr": "Celle qui se rapproche le plus de la Beta AR (9,2 contre 9,3). Elle est coupée pour l'escalade et n'a pas de poches pour les mains.",
+     "it": "Quella che più si avvicina alla Beta AR (9,2 contro 9,3). Ha un taglio da arrampicata e non ha tasche per le mani."
+    },
+    "enlace": "arcteryx-beta-ar-jacket",
+    "requiere": "",
+    "alerta": "entra",
+    "comprobado": "28/12/2026"
+   },
+   {
+    "grupo": "no_entra",
+    "id": "patagonia-m10-storm",
+    "modelo": "Patagonia M10 Storm",
+    "motivo": {
+     "es": "Pesa 30 g menos que la Beta SL, pero no lleva cremalleras de ventilación en las axilas.",
+     "en": "It weighs 30 g less than the Beta SL but has no underarm ventilation zips.",
+     "de": "Sie wiegt 30 g weniger als die Beta SL, hat aber keine Belüftungsreißverschlüsse unter den Armen.",
+     "fr": "Elle pèse 30 g de moins que la Beta SL, mais n'a pas de zips d'aération sous les bras.",
+     "it": "Pesa 30 g in meno della Beta SL, ma non ha le zip di ventilazione sotto le ascelle."
+    },
+    "enlace": "arcteryx-beta-sl-jacket",
+    "requiere": "",
+    "alerta": "entra",
+    "comprobado": "25/12/2026"
+   }
+  ],
+  "plumiferos": [
+   {
+    "grupo": "espera",
+    "id": "rab-neutrino-pro-hoody",
+    "modelo": "Rab Neutrino Pro",
+    "motivo": {
+     "es": "Tendría la mejor nota de la categoría (8,7). Está agotado en las dos tiendas que miramos.",
+     "en": "It would have the best score in the category (8.7). It is sold out in the two shops we checked.",
+     "de": "Sie hätte die beste Note der Kategorie (8,7). In den beiden geprüften Shops ist sie ausverkauft.",
+     "fr": "Elle aurait la meilleure note de la catégorie (8,7). Elle est épuisée dans les deux boutiques consultées.",
+     "it": "Avrebbe il voto migliore della categoria (8,7). È esaurito nei due negozi che abbiamo controllato."
+    },
+    "enlace": "",
+    "requiere": "",
+    "alerta": "entra",
+    "comprobado": "30/12/2026"
+   },
+   {
+    "grupo": "espera",
+    "id": "rab-microlight-alpine-aw26",
+    "modelo": "Rab Microlight Alpine (2026)",
+    "motivo": {
+     "es": "La versión nueva del que ya tenemos, con la misma nota. Entrará cuando la vendan dos tiendas que envíen a España.",
+     "en": "The new version of the one we already have, with the same score. It will come in when two shops that ship to Spain sell it.",
+     "de": "Die neue Version der Jacke, die wir schon haben, mit derselben Note. Sie kommt dazu, sobald zwei Shops sie verkaufen, die nach Spanien liefern.",
+     "fr": "La nouvelle version de celle que nous avons déjà, avec la même note. Elle entrera quand deux boutiques livrant en Espagne la vendront.",
+     "it": "La nuova versione di quello che abbiamo già, con lo stesso voto. Entrerà quando lo venderanno due negozi che spediscono in Spagna."
+    },
+    "enlace": "rab-microlight-alpine-jacket",
+    "requiere": "",
+    "alerta": "entra",
+    "comprobado": "25/12/2026"
+   },
+   {
+    "grupo": "no_entra",
+    "id": "arcteryx-thorium-hoody",
+    "modelo": "Arc'teryx Thorium Hoody",
+    "motivo": {
+     "es": "La misma idea que el Cerium con 180 g más y un plumón que abulta más (750 cuin, frente a 850).",
+     "en": "The same idea as the Cerium with 180 g more and bulkier down (750 cuin, against 850).",
+     "de": "Dieselbe Idee wie die Cerium, aber mit 180 g mehr und Daunen, die mehr Platz brauchen (750 cuin gegenüber 850).",
+     "fr": "La même idée que la Cerium avec 180 g de plus et un duvet plus encombrant (750 cuin, contre 850).",
+     "it": "La stessa idea del Cerium con 180 g in più e un piumino più ingombrante (750 cuin, contro 850)."
+    },
+    "enlace": "arcteryx-cerium-hoody",
+    "requiere": "",
+    "alerta": "entra",
+    "comprobado": "25/12/2026"
+   }
+  ],
+  "sacos-de-dormir": [
+   {
+    "grupo": "salio",
+    "id": "pajak-core-400",
+    "modelo": "Pajak Core 400",
+    "motivo": {
+     "es": "Pajak ha dejado de fabricarlo. Su relevo es el Core 350.",
+     "en": "Pajak no longer makes it. Its successor is the Core 350.",
+     "de": "Pajak stellt ihn nicht mehr her. Sein Nachfolger ist der Core 350.",
+     "fr": "Pajak ne le fabrique plus. Son successeur est le Core 350.",
+     "it": "Pajak non lo produce più. Il suo successore è il Core 350."
+    },
+    "enlace": "pajak-core-350",
+    "requiere": "pajak-core-350",
+    "alerta": "",
+    "comprobado": "17/12/2026"
+   },
+   {
+    "grupo": "no_entra",
+    "id": "thermarest-parsec-20f",
+    "modelo": "Therm-a-Rest Parsec −6 °C",
+    "motivo": {
+     "es": "Más ancho en los pies, pero pesa 90 g más que el Spark −9 y abriga un grado menos.",
+     "en": "Roomier at the feet, but it weighs 90 g more than the Spark −9 and is one degree less warm.",
+     "de": "Im Fußbereich weiter, aber 90 g schwerer als der Spark −9 und um ein Grad weniger warm.",
+     "fr": "Plus large aux pieds, mais il pèse 90 g de plus que le Spark −9 et tient chaud un degré de moins.",
+     "it": "Più largo ai piedi, ma pesa 90 g in più dello Spark −9 e scalda un grado in meno."
+    },
+    "enlace": "sea-to-summit-spark-9-c",
+    "requiere": "",
+    "alerta": "entra",
+    "comprobado": "30/12/2026"
+   },
+   {
+    "grupo": "no_entra",
+    "id": "western-mountaineering-ultralite",
+    "modelo": "Western Mountaineering UltraLite",
+    "motivo": {
+     "es": "Hermano del VersaLite: 85 g menos a cambio de dos grados menos de abrigo y menos anchura.",
+     "en": "Sibling of the VersaLite: 85 g less in exchange for two degrees less warmth and a narrower cut.",
+     "de": "Der Bruder des VersaLite: 85 g weniger, dafür zwei Grad weniger Wärme und enger geschnitten.",
+     "fr": "Le frère du VersaLite : 85 g de moins en échange de deux degrés de chaleur en moins et d'une coupe plus étroite.",
+     "it": "Fratello del VersaLite: 85 g in meno in cambio di due gradi di calore in meno e di una minore larghezza."
+    },
+    "enlace": "western-mountaineering-versalite",
+    "requiere": "",
+    "alerta": "entra",
+    "comprobado": "30/12/2026"
+   },
+   {
+    "grupo": "no_entra",
+    "id": "rab-mythic-ultra-360",
+    "modelo": "Rab Mythic Ultra 360",
+    "motivo": {
+     "es": "Abriga igual que el Spark −9 y pesa menos, pero solo lleva media cremallera y ocupa más en la mochila.",
+     "en": "As warm as the Spark −9 and lighter, but it only has a half zip and takes up more room in the pack.",
+     "de": "So warm wie der Spark −9 und leichter, hat aber nur einen halben Reißverschluss und braucht mehr Platz im Rucksack.",
+     "fr": "Aussi chaud que le Spark −9 et plus léger, mais il n'a qu'un demi-zip et prend plus de place dans le sac.",
+     "it": "Scalda come lo Spark −9 e pesa meno, ma ha solo mezza zip e occupa più spazio nello zaino."
+    },
+    "enlace": "sea-to-summit-spark-9-c",
+    "requiere": "",
+    "alerta": "entra",
+    "comprobado": "25/12/2026"
+   },
+   {
+    "grupo": "agotado",
+    "id": "pajak-core-350",
+    "modelo": "Pajak Core 350",
+    "desde": "22/12/2026",
+    "enlace": "pajak-core-350",
+    "alerta": "vuelve"
+   }
+  ],
+  "botas-de-trekking": [
+   {
+    "grupo": "no_entra",
+    "id": "zamberlan-996-vioz-gtx",
+    "modelo": "Zamberlan 996 Vioz GTX",
+    "motivo": {
+     "es": "Empata en nota con la Hanwag Tatra II y sirve para lo mismo. No ponemos dos botas para el mismo uso.",
+     "en": "It ties on score with the Hanwag Tatra II and does the same job. We do not list two boots for the same use.",
+     "de": "Gleiche Note wie der Hanwag Tatra II und für denselben Zweck. Wir nehmen keine zwei Stiefel für denselben Einsatz auf.",
+     "fr": "Même note que la Hanwag Tatra II et même usage. Nous ne proposons pas deux chaussures pour le même usage.",
+     "it": "Stesso voto dell'Hanwag Tatra II e stesso scopo. Non proponiamo due scarponi per lo stesso uso."
+    },
+    "enlace": "hanwag-tatra-ii-gtx",
+    "requiere": "",
+    "alerta": "entra",
+    "comprobado": "25/12/2026"
+   },
+   {
+    "grupo": "no_entra",
+    "id": "lowa-camino-evo-gtx",
+    "modelo": "Lowa Camino Evo GTX",
+    "motivo": {
+     "es": "Para el mismo uso que la Hanwag Tatra II, pesa 80 g más el par y saca algo menos de nota (8,3 frente a 8,5).",
+     "en": "For the same use as the Hanwag Tatra II, it weighs 80 g more per pair and scores slightly lower (8.3 against 8.5).",
+     "de": "Für denselben Einsatz wie der Hanwag Tatra II wiegt er 80 g mehr pro Paar und erhält eine etwas niedrigere Note (8,3 gegenüber 8,5).",
+     "fr": "Pour le même usage que la Hanwag Tatra II, elle pèse 80 g de plus la paire et obtient une note un peu plus basse (8,3 contre 8,5).",
+     "it": "Per lo stesso uso dell'Hanwag Tatra II, pesa 80 g in più al paio e ha un voto leggermente più basso (8,3 contro 8,5)."
+    },
+    "enlace": "hanwag-tatra-ii-gtx",
+    "requiere": "",
+    "alerta": "entra",
+    "comprobado": "25/12/2026"
+   }
+  ],
+  "zapatillas-trail": [
+   {
+    "grupo": "espera",
+    "id": "altra-lone-peak-10-plus",
+    "modelo": "Altra Lone Peak 10+",
+    "motivo": {
+     "es": "Se espera en enero de 2027. Con los datos publicados empata con la 9+ que ya tenemos.",
+     "en": "Expected in January 2027. On the published data it ties with the 9+ we already have.",
+     "de": "Wird im Januar 2027 erwartet. Nach den veröffentlichten Daten liegt er gleichauf mit dem 9+, den wir schon haben.",
+     "fr": "Attendue en janvier 2027. D'après les données publiées, elle fait jeu égal avec la 9+ que nous avons déjà.",
+     "it": "È attesa a gennaio 2027. Secondo i dati pubblicati è alla pari con la 9+ che abbiamo già."
+    },
+    "enlace": "altra-lone-peak-9-plus",
+    "requiere": "",
+    "alerta": "entra",
+    "comprobado": "28/12/2026"
+   }
+  ],
+  "sillas-de-camping": [
+   {
+    "grupo": "no_entra",
+    "id": "helinox-chair-one-re",
+    "modelo": "Helinox Chair One (re)",
+    "motivo": {
+     "es": "Reparte mejor el peso del cuerpo, pero pesa 130 g más que la Chair One y abulta más plegada.",
+     "en": "It spreads body weight better, but it weighs 130 g more than the Chair One and is bulkier when folded.",
+     "de": "Er verteilt das Körpergewicht besser, wiegt aber 130 g mehr als der Chair One und ist gefaltet sperriger.",
+     "fr": "Elle répartit mieux le poids du corps, mais pèse 130 g de plus que la Chair One et prend plus de place une fois pliée.",
+     "it": "Distribuisce meglio il peso del corpo, ma pesa 130 g in più della Chair One e da chiusa è più ingombrante."
+    },
+    "enlace": "helinox-chair-one",
+    "requiere": "",
+    "alerta": "entra",
+    "comprobado": "25/12/2026"
+   },
+   {
+    "grupo": "no_entra",
+    "id": "helinox-chair-one-high-back-re",
+    "modelo": "Helinox Chair One High-Back (re)",
+    "motivo": {
+     "es": "El respaldo alto es más cómodo, pero pesa 1.157 g y mide 46 cm plegada; la Chair One, 890 g y 35 cm.",
+     "en": "The high back is more comfortable, but it weighs 1,157 g and measures 46 cm folded; the Chair One, 890 g and 35 cm.",
+     "de": "Die hohe Lehne ist bequemer, aber er wiegt 1.157 g und misst gefaltet 46 cm; der Chair One 890 g und 35 cm.",
+     "fr": "Le dossier haut est plus confortable, mais elle pèse 1 157 g et mesure 46 cm pliée ; la Chair One, 890 g et 35 cm.",
+     "it": "Lo schienale alto è più comodo, ma pesa 1.157 g e da chiusa misura 46 cm; la Chair One, 890 g e 35 cm."
+    },
+    "enlace": "helinox-chair-one",
+    "requiere": "",
+    "alerta": "entra",
+    "comprobado": "25/12/2026"
+   },
+   {
+    "grupo": "no_entra",
+    "id": "helinox-chair-zero-lt",
+    "modelo": "Helinox Chair Zero LT",
+    "motivo": {
+     "es": "Casi igual que la Chair Zero. Se hunde menos en la arena, pero abulta algo más plegada.",
+     "en": "Almost the same as the Chair Zero. It sinks less into sand but is slightly bulkier when folded.",
+     "de": "Fast wie der Chair Zero. Er sinkt weniger in den Sand ein, ist gefaltet aber etwas sperriger.",
+     "fr": "Presque identique à la Chair Zero. Elle s'enfonce moins dans le sable, mais prend un peu plus de place une fois pliée.",
+     "it": "Quasi uguale alla Chair Zero. Affonda meno nella sabbia, ma da chiusa è un po' più ingombrante."
+    },
+    "enlace": "helinox-chair-zero",
+    "requiere": "",
+    "alerta": "entra",
+    "comprobado": "25/12/2026"
+   }
+  ],
+  "mochilas-de-dia": [
+   {
+    "grupo": "no_entra",
+    "id": "gregory-zulu-28-lt",
+    "modelo": "Gregory Zulu 28 LT",
+    "motivo": {
+     "es": "La que más cerca se ha quedado: pesa 340 g menos que la Zulu 30, pero ventila peor la espalda.",
+     "en": "The one that came closest: it weighs 340 g less than the Zulu 30 but ventilates the back less well.",
+     "de": "Er war am knappsten dran: 340 g leichter als der Zulu 30, belüftet den Rücken aber schlechter.",
+     "fr": "Celui qui s'en est le plus approché : il pèse 340 g de moins que le Zulu 30, mais ventile moins bien le dos.",
+     "it": "Quello che ci è andato più vicino: pesa 340 g in meno dello Zulu 30, ma ventila peggio la schiena."
+    },
+    "enlace": "gregory-zulu-30",
+    "requiere": "",
+    "alerta": "entra",
+    "comprobado": "25/12/2026"
+   },
+   {
+    "grupo": "no_entra",
+    "id": "osprey-stratos-24",
+    "modelo": "Osprey Stratos 24",
+    "motivo": {
+     "es": "Espalda ventilada como la Deuter Futura 27, con 3 litros menos y 90 g más.",
+     "en": "A ventilated back like the Deuter Futura 27, with 3 litres less and 90 g more.",
+     "de": "Belüfteter Rücken wie beim Deuter Futura 27, mit 3 Litern weniger und 90 g mehr.",
+     "fr": "Un dos ventilé comme le Deuter Futura 27, avec 3 litres de moins et 90 g de plus.",
+     "it": "Schienale ventilato come il Deuter Futura 27, con 3 litri in meno e 90 g in più."
+    },
+    "enlace": "deuter-futura-27",
+    "requiere": "",
+    "alerta": "entra",
+    "comprobado": "25/12/2026"
+   }
+  ],
+  "mochilas-de-trekking": [
+   {
+    "grupo": "espera",
+    "id": "granite-gear-blaze-60",
+    "modelo": "Granite Gear Blaze 60",
+    "motivo": {
+     "es": "Empata en nota con la Osprey Aether 65 y pesa mucho menos. No la hemos encontrado en ninguna tienda española.",
+     "en": "It ties on score with the Osprey Aether 65 and weighs far less. We have not found it in any Spanish shop.",
+     "de": "Gleiche Note wie der Osprey Aether 65 und deutlich leichter. Wir haben ihn in keinem spanischen Shop gefunden.",
+     "fr": "Même note que l'Osprey Aether 65 et bien plus léger. Nous ne l'avons trouvé dans aucune boutique espagnole.",
+     "it": "Stesso voto dell'Osprey Aether 65 e molto più leggero. Non l'abbiamo trovato in nessun negozio spagnolo."
+    },
+    "enlace": "osprey-aether-65",
+    "requiere": "",
+    "alerta": "entra",
+    "comprobado": "25/12/2026"
+   },
+   {
+    "grupo": "espera",
+    "id": "osprey-atmos-ag-65-2027",
+    "modelo": "Osprey Atmos AG 65 (2027)",
+    "motivo": {
+     "es": "Aún no se vende en España. Con los datos publicados empata con la que ya tenemos.",
+     "en": "Not on sale in Spain yet. On the published data it ties with the one we already have.",
+     "de": "In Spanien noch nicht erhältlich. Nach den veröffentlichten Daten liegt er gleichauf mit dem, den wir schon haben.",
+     "fr": "Pas encore en vente en Espagne. D'après les données publiées, il fait jeu égal avec celui que nous avons déjà.",
+     "it": "Non è ancora in vendita in Spagna. Secondo i dati pubblicati è alla pari con quello che abbiamo già."
+    },
+    "enlace": "osprey-atmos-ag-65",
+    "requiere": "",
+    "alerta": "entra",
+    "comprobado": "25/12/2026"
+   },
+   {
+    "grupo": "espera",
+    "id": "deuter-aircontact-core-2026",
+    "modelo": "Deuter Aircontact Core (2026)",
+    "motivo": {
+     "es": "La versión nueva saca la misma nota que la nuestra. Falta confirmar que las tiendas ya envían la de 2026.",
+     "en": "The new version gets the same score as ours. We still have to confirm that shops are already shipping the 2026 one.",
+     "de": "Die neue Version erhält dieselbe Note wie unsere. Noch zu bestätigen ist, dass die Shops schon die 2026er liefern.",
+     "fr": "La nouvelle version obtient la même note que la nôtre. Il reste à confirmer que les boutiques envoient déjà celle de 2026.",
+     "it": "La nuova versione ha lo stesso voto della nostra. Resta da confermare che i negozi spediscano già quella del 2026."
+    },
+    "enlace": "deuter-aircontact-core-60-plus-10",
+    "requiere": "",
+    "alerta": "entra",
+    "comprobado": "25/12/2026"
+   }
+  ],
+  "tiendas-de-campana": [
+   {
+    "grupo": "espera",
+    "id": "durston-x-mid-pro-2-plus",
+    "modelo": "Durston X-Mid Pro 2+",
+    "motivo": {
+     "es": "Saca la mejor nota de la categoría (8,9). Es la Pro 2 con 15 cm más de ancho. A 30/12/2026 estaba agotada en las tres tiendas europeas donde la buscamos.",
+     "en": "It has the best score in the category (8.9). It is the Pro 2 with 15 cm more width. As of 30/12/2026 it was sold out in the three European shops where we looked.",
+     "de": "Es hat die beste Note der Kategorie (8,9). Es ist das Pro 2 mit 15 cm mehr Breite. Am 30.12.2026 war es in den drei europäischen Shops, in denen wir gesucht haben, ausverkauft.",
+     "fr": "Elle a la meilleure note de la catégorie (8,9). C'est la Pro 2 avec 15 cm de largeur en plus. Au 30/12/2026, elle était épuisée dans les trois boutiques européennes où nous l'avons cherchée.",
+     "it": "Ha il voto migliore della categoria (8,9). È la Pro 2 con 15 cm di larghezza in più. Al 30/12/2026 era esaurita nei tre negozi europei in cui l'abbiamo cercata."
+    },
+    "enlace": "durston-x-mid-pro-2",
+    "requiere": "",
+    "alerta": "entra",
+    "comprobado": "30/12/2026"
+   },
+   {
+    "grupo": "no_entra",
+    "id": "nemo-dragonfly-osmo-2p",
+    "modelo": "Nemo Dragonfly OSMO 2P",
+    "motivo": {
+     "es": "Empata en nota con la Big Agnes Copper Spur, para el mismo uso y con 120 g más.",
+     "en": "It ties on score with the Big Agnes Copper Spur, for the same use and with 120 g more.",
+     "de": "Gleiche Note wie das Big Agnes Copper Spur, für denselben Einsatz und mit 120 g mehr.",
+     "fr": "Même note que la Big Agnes Copper Spur, pour le même usage et avec 120 g de plus.",
+     "it": "Stesso voto della Big Agnes Copper Spur, per lo stesso uso e con 120 g in più."
+    },
+    "enlace": "big-agnes-copper-spur-ul2",
+    "requiere": "",
+    "alerta": "entra",
+    "comprobado": "25/12/2026"
+   },
+   {
+    "grupo": "no_entra",
+    "id": "hilleberg-helags-2",
+    "modelo": "Hilleberg Helags 2",
+    "motivo": {
+     "es": "Pesa 900 g menos que la Allak 2, pero es para tres estaciones y necesita piquetas para sostenerse.",
+     "en": "It weighs 900 g less than the Allak 2, but it is a three-season tent and needs pegs to stay up.",
+     "de": "Es wiegt 900 g weniger als das Allak 2, ist aber ein Dreijahreszeitenzelt und braucht Heringe, um zu stehen.",
+     "fr": "Elle pèse 900 g de moins que l'Allak 2, mais c'est une tente trois saisons qui a besoin de sardines pour tenir debout.",
+     "it": "Pesa 900 g in meno della Allak 2, ma è una tenda tre stagioni e ha bisogno dei picchetti per stare in piedi."
+    },
+    "enlace": "hilleberg-allak-2",
+    "requiere": "",
+    "alerta": "entra",
+    "comprobado": "25/12/2026"
+   },
+   {
+    "grupo": "agotado",
+    "id": "exped-venus-ii-extreme",
+    "modelo": "Exped Venus II Extreme",
+    "desde": "11/12/2026",
+    "enlace": "exped-venus-ii-extreme",
+    "alerta": "vuelve"
+   }
+  ]
+ }
+}
