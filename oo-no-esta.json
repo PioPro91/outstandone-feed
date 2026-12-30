@@ -519,6 +519,22 @@
   ],
   "botas-de-trekking": [
    {
+    "grupo": "salio",
+    "id": "salomon-quest-4-gtx",
+    "modelo": "Salomon Quest 4 GTX",
+    "motivo": {
+     "es": "La sustituye la Quest 5: la misma idea con 140 g menos el par y mejor nota.",
+     "en": "Replaced by the Quest 5: the same idea with 140 g less per pair and a better score.",
+     "de": "Ersetzt durch den Quest 5: dieselbe Idee mit 140 g weniger pro Paar und besserer Note.",
+     "fr": "Remplacée par la Quest 5 : la même idée avec 140 g de moins la paire et une meilleure note.",
+     "it": "Lo sostituisce il Quest 5: la stessa idea con 140 g in meno al paio e un voto migliore."
+    },
+    "enlace": "salomon-quest-5-gtx",
+    "requiere": "salomon-quest-5-gtx",
+    "alerta": "",
+    "comprobado": "29/12/2026"
+   },
+   {
     "grupo": "no_entra",
     "id": "zamberlan-996-vioz-gtx",
     "modelo": "Zamberlan 996 Vioz GTX",
@@ -552,6 +568,22 @@
    }
   ],
   "zapatillas-trail": [
+   {
+    "grupo": "no_entra",
+    "id": "saucony-peregrine-16",
+    "modelo": "Saucony Peregrine 16",
+    "motivo": {
+     "es": "Muy buena nota (9,4), pero hace lo mismo que la Merrell Agility Peak 6 con menos taco para el barro.",
+     "en": "A very good score (9.4), but it does the same as the Merrell Agility Peak 6 with shallower lugs for mud.",
+     "de": "Sehr gute Note (9,4), leistet aber dasselbe wie der Merrell Agility Peak 6 mit weniger Stollen für Schlamm.",
+     "fr": "Très bonne note (9,4), mais elle fait la même chose que la Merrell Agility Peak 6 avec moins de crampons pour la boue.",
+     "it": "Ottimo voto (9,4), ma fa le stesse cose della Merrell Agility Peak 6 con tasselli meno profondi per il fango."
+    },
+    "enlace": "merrell-agility-peak-6",
+    "requiere": "merrell-agility-peak-6",
+    "alerta": "entra",
+    "comprobado": "28/12/2026"
+   },
    {
     "grupo": "espera",
     "id": "altra-lone-peak-10-plus",
@@ -733,6 +765,22 @@
     },
     "enlace": "big-agnes-copper-spur-ul2",
     "requiere": "",
+    "alerta": "entra",
+    "comprobado": "25/12/2026"
+   },
+   {
+    "grupo": "no_entra",
+    "id": "nemo-dagger-osmo-2p",
+    "modelo": "Nemo Dagger OSMO 2P",
+    "motivo": {
+     "es": "Más ancha por dentro, pero pesa lo mismo que la MSR Hubba Hubba HD 2 y aguanta menos agua.",
+     "en": "Wider inside, but it weighs the same as the MSR Hubba Hubba HD 2 and withstands less water.",
+     "de": "Innen breiter, wiegt aber so viel wie das MSR Hubba Hubba HD 2 und hält weniger Wasser ab.",
+     "fr": "Plus large à l'intérieur, mais elle pèse autant que la MSR Hubba Hubba HD 2 et résiste moins à l'eau.",
+     "it": "Più larga all'interno, ma pesa quanto la MSR Hubba Hubba HD 2 e resiste meno all'acqua."
+    },
+    "enlace": "msr-hubba-hubba-hd-2",
+    "requiere": "msr-hubba-hubba-hd-2",
     "alerta": "entra",
     "comprobado": "25/12/2026"
    },
