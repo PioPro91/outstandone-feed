@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-31",
+ "generado": "2027-01-01",
  "textos": {
   "titulo": {
    "es": "¿No ves el que buscabas?",
@@ -123,6 +123,22 @@
     },
     "enlace": "garmin-fenix-8-amoled-47-mm",
     "requiere": "",
+    "alerta": "entra",
+    "comprobado": "25/12/2026"
+   },
+   {
+    "grupo": "no_entra",
+    "id": "amazfit-t-rex-ultra-2",
+    "modelo": "Amazfit T-Rex Ultra 2",
+    "motivo": {
+     "es": "Muy buen reloj: empata en nota con el Fenix 8. Sirve para lo mismo que el T-Rex 3 Pro, que cuesta bastante menos.",
+     "en": "A very good watch: it ties with the Fenix 8 on score. It does the same job as the T-Rex 3 Pro, which costs considerably less.",
+     "de": "Eine sehr gute Uhr: In der Note liegt sie gleichauf mit der Fenix 8. Sie eignet sich für dasselbe wie die T-Rex 3 Pro, die deutlich weniger kostet.",
+     "fr": "Très bonne montre : elle obtient la même note que la Fenix 8. Elle sert au même usage que la T-Rex 3 Pro, nettement moins chère.",
+     "it": "Ottimo orologio: ha lo stesso voto del Fenix 8. Serve allo stesso uso del T-Rex 3 Pro, che costa parecchio meno."
+    },
+    "enlace": "amazfit-t-rex-3-pro-48-mm",
+    "requiere": "amazfit-t-rex-3-pro-48-mm",
     "alerta": "entra",
     "comprobado": "25/12/2026"
    },
@@ -277,6 +293,54 @@
   ],
   "camaras-de-accion": [
    {
+    "grupo": "salio",
+    "id": "gopro-hero13-black",
+    "modelo": "GoPro HERO13 Black",
+    "motivo": {
+     "es": "La sustituye la GoPro MISSION 1: sensor de 1 pulgada, más batería y hasta 20 m bajo el agua, frente a 10.",
+     "en": "Replaced by the GoPro MISSION 1: 1-inch sensor, more battery and up to 20 m under water, against 10.",
+     "de": "Ersetzt durch die GoPro MISSION 1: 1-Zoll-Sensor, mehr Akku und bis zu 20 m unter Wasser statt 10.",
+     "fr": "Remplacée par la GoPro MISSION 1 : capteur de 1 pouce, plus d'autonomie et jusqu'à 20 m sous l'eau, contre 10.",
+     "it": "La sostituisce la GoPro MISSION 1: sensore da 1 pollice, più batteria e fino a 20 m sott'acqua, contro 10."
+    },
+    "enlace": "gopro-mission-1",
+    "requiere": "gopro-mission-1",
+    "alerta": "",
+    "comprobado": "30/12/2026"
+   },
+   {
+    "grupo": "no_entra",
+    "id": "gopro-mission-1-pro",
+    "modelo": "GoPro MISSION 1 PRO",
+    "motivo": {
+     "es": "Empata en nota con la MISSION 1 y cuesta más. Solo compensa si necesitas 8K a 60 o 4K a 240 imágenes por segundo.",
+     "en": "It ties on score with the MISSION 1 and costs more. Only worth it if you need 8K at 60 or 4K at 240 frames per second.",
+     "de": "Gleiche Note wie die MISSION 1, aber teurer. Lohnt sich nur, wenn du 8K mit 60 oder 4K mit 240 Bildern pro Sekunde brauchst.",
+     "fr": "Même note que la MISSION 1, mais plus chère. Elle ne vaut le coup que si tu as besoin de la 8K à 60 ou de la 4K à 240 images par seconde.",
+     "it": "Stesso voto della MISSION 1, ma costa di più. Conviene solo se ti serve l'8K a 60 o il 4K a 240 fotogrammi al secondo."
+    },
+    "enlace": "gopro-mission-1",
+    "requiere": "gopro-mission-1",
+    "alerta": "entra",
+    "comprobado": "25/12/2026"
+   },
+   {
+    "grupo": "no_entra",
+    "id": "dji-osmo-360-ii",
+    "modelo": "DJI Osmo 360 II",
+    "motivo": {
+     "es": "Para grabar en 360° preferimos la Insta360 X6: 140 minutos en 8K frente a 100, y 20 m bajo el agua frente a 10.",
+     "en": "For 360° video we prefer the Insta360 X6: 140 minutes in 8K against 100, and 20 m under water against 10.",
+     "de": "Für 360°-Aufnahmen bevorzugen wir die Insta360 X6: 140 Minuten in 8K gegenüber 100 und 20 m unter Wasser gegenüber 10.",
+     "fr": "Pour filmer à 360°, nous préférons l'Insta360 X6 : 140 minutes en 8K contre 100, et 20 m sous l'eau contre 10.",
+     "it": "Per riprendere a 360° preferiamo la Insta360 X6: 140 minuti in 8K contro 100, e 20 m sott'acqua contro 10."
+    },
+    "enlace": "insta360-x6",
+    "requiere": "insta360-x6",
+    "alerta": "entra",
+    "comprobado": "25/12/2026"
+   },
+   {
     "grupo": "espera",
     "id": "insta360-ace-pro-3",
     "modelo": "Insta360 Ace Pro 3",
@@ -294,6 +358,38 @@
    }
   ],
   "drones": [
+   {
+    "grupo": "salio",
+    "id": "dji-mini-4-pro-fly-more-combo",
+    "modelo": "DJI Mini 4 Pro",
+    "motivo": {
+     "es": "Lo sustituye el DJI Lito X1: pesa lo mismo, saca mejor nota, cuesta menos y añade un sensor LiDAR delantero.",
+     "en": "Replaced by the DJI Lito X1: same weight, better score, lower price and an added front LiDAR sensor.",
+     "de": "Ersetzt durch die DJI Lito X1: gleiches Gewicht, bessere Note, günstiger und zusätzlich mit LiDAR-Sensor vorn.",
+     "fr": "Remplacé par le DJI Lito X1 : même poids, meilleure note, moins cher et avec un capteur LiDAR avant en plus.",
+     "it": "Lo sostituisce il DJI Lito X1: stesso peso, voto migliore, costa meno e aggiunge un sensore LiDAR anteriore."
+    },
+    "enlace": "dji-lito-x1-fly-more-combo",
+    "requiere": "dji-lito-x1-fly-more-combo",
+    "alerta": "",
+    "comprobado": "30/12/2026"
+   },
+   {
+    "grupo": "salio",
+    "id": "potensic-atom-2-fly-more-combo",
+    "modelo": "Potensic Atom 2",
+    "motivo": {
+     "es": "Lo sustituye el DJI Lito 1, que detecta obstáculos en todas las direcciones. El Atom 2 no los detecta.",
+     "en": "Replaced by the DJI Lito 1, which detects obstacles in every direction. The Atom 2 does not detect them.",
+     "de": "Ersetzt durch die DJI Lito 1, die Hindernisse in alle Richtungen erkennt. Die Atom 2 erkennt keine.",
+     "fr": "Remplacé par le DJI Lito 1, qui détecte les obstacles dans toutes les directions. L'Atom 2 ne les détecte pas.",
+     "it": "Lo sostituisce il DJI Lito 1, che rileva gli ostacoli in tutte le direzioni. L'Atom 2 non li rileva."
+    },
+    "enlace": "dji-lito-1-fly-more-combo",
+    "requiere": "dji-lito-1-fly-more-combo",
+    "alerta": "",
+    "comprobado": "30/12/2026"
+   },
    {
     "grupo": "no_entra",
     "id": "dji-mavic-4-pro",
@@ -585,6 +681,22 @@
     "comprobado": "28/12/2026"
    },
    {
+    "grupo": "no_entra",
+    "id": "brooks-cascadia-20",
+    "modelo": "Brooks Cascadia 20",
+    "motivo": {
+     "es": "La más nueva pierde la placa que protege de las piedras. Por eso nos quedamos con la 19.",
+     "en": "The newest one loses the plate that protects against stones. That is why we stay with the 19.",
+     "de": "Der neueste verliert die Platte, die vor Steinen schützt. Deshalb bleiben wir beim 19er.",
+     "fr": "La plus récente perd la plaque qui protège des pierres. C'est pourquoi nous gardons la 19.",
+     "it": "La più nuova perde la piastra che protegge dalle pietre. Per questo restiamo con la 19."
+    },
+    "enlace": "brooks-cascadia-19",
+    "requiere": "brooks-cascadia-19",
+    "alerta": "entra",
+    "comprobado": "28/12/2026"
+   },
+   {
     "grupo": "espera",
     "id": "altra-lone-peak-10-plus",
     "modelo": "Altra Lone Peak 10+",
@@ -681,6 +793,22 @@
     },
     "enlace": "deuter-futura-27",
     "requiere": "",
+    "alerta": "entra",
+    "comprobado": "25/12/2026"
+   },
+   {
+    "grupo": "no_entra",
+    "id": "deuter-speed-lite-pro-25",
+    "modelo": "Deuter Speed Lite Pro 25",
+    "motivo": {
+     "es": "La Speed Lite Pro 30 da 5 litros más por solo 80 g.",
+     "en": "The Speed Lite Pro 30 gives 5 litres more for only 80 g.",
+     "de": "Der Speed Lite Pro 30 bietet 5 Liter mehr für nur 80 g.",
+     "fr": "Le Speed Lite Pro 30 offre 5 litres de plus pour seulement 80 g.",
+     "it": "Lo Speed Lite Pro 30 offre 5 litri in più per soli 80 g."
+    },
+    "enlace": "deuter-speed-lite-pro-30",
+    "requiere": "deuter-speed-lite-pro-30",
     "alerta": "entra",
     "comprobado": "25/12/2026"
    }
