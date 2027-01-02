@@ -143,20 +143,20 @@
     "comprobado": "25/12/2026"
    },
    {
-    "grupo": "espera",
-    "id": "coros-vertix-4",
-    "modelo": "COROS Vertix 4",
+    "grupo": "salio",
+    "id": "coros-vertix-2s",
+    "modelo": "COROS Vertix 2S",
     "motivo": {
-     "es": "Saca buena nota (9,2), pero es muy reciente y aún lo venden pocas tiendas que envíen a España.",
-     "en": "It scores well (9.2), but it is very recent and few shops that ship to Spain sell it yet.",
-     "de": "Sie erzielt eine gute Note (9,2), ist aber ganz neu und bisher nur bei wenigen Shops erhältlich, die nach Spanien liefern.",
-     "fr": "Elle obtient une bonne note (9,2), mais elle est très récente et peu de boutiques livrant en Espagne la vendent pour l'instant.",
-     "it": "Ha un buon voto (9,2), ma è molto recente e per ora lo vendono pochi negozi che spediscono in Spagna."
+     "es": "Lo sustituye el Vertix 4: pantalla AMOLED, mejor nota (9,2 frente a 8,6) y 60 h con la máxima precisión, frente a 43.",
+     "en": "Replaced by the Vertix 4: AMOLED display, better score (9.2 against 8.6) and 60 h at maximum accuracy, against 43.",
+     "de": "Ersetzt durch die Vertix 4: AMOLED-Display, bessere Note (9,2 gegenüber 8,6) und 60 h mit höchster Genauigkeit statt 43.",
+     "fr": "Remplacée par la Vertix 4 : écran AMOLED, meilleure note (9,2 contre 8,6) et 60 h avec la précision maximale, contre 43.",
+     "it": "Lo sostituisce il Vertix 4: display AMOLED, voto migliore (9,2 contro 8,6) e 60 h con la massima precisione, contro 43."
     },
-    "enlace": "coros-vertix-2s",
-    "requiere": "",
-    "alerta": "entra",
-    "comprobado": "25/12/2026"
+    "enlace": "coros-vertix-4",
+    "requiere": "coros-vertix-4",
+    "alerta": "",
+    "comprobado": "01/01/2027"
    },
    {
     "grupo": "no_entra",
@@ -242,22 +242,6 @@
    }
   ],
   "bastones": [
-   {
-    "grupo": "espera",
-    "id": "leki-sherpa-fx-carbon-strong",
-    "modelo": "Leki Sherpa FX Carbon Strong",
-    "motivo": {
-     "es": "El más robusto de los que hemos estudiado. Está agotado o sin confirmar en las tres tiendas que miramos.",
-     "en": "The sturdiest of those we have studied. It is sold out or unconfirmed in the three shops we checked.",
-     "de": "Der robusteste von allen, die wir untersucht haben. In den drei geprüften Shops ist er ausverkauft oder der Bestand nicht bestätigt.",
-     "fr": "Le plus robuste de ceux que nous avons étudiés. Il est épuisé ou non confirmé dans les trois boutiques consultées.",
-     "it": "Il più robusto tra quelli che abbiamo studiato. È esaurito o non confermato nei tre negozi che abbiamo controllato."
-    },
-    "enlace": "",
-    "requiere": "",
-    "alerta": "entra",
-    "comprobado": "30/12/2026"
-   },
    {
     "grupo": "espera",
     "id": "leki-black-series-fx-carbon",
