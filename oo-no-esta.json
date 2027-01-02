@@ -1,5 +1,5 @@
 {
- "generado": "2027-01-01",
+ "generado": "2027-01-02",
  "textos": {
   "titulo": {
    "es": "¿No ves el que buscabas?",
@@ -197,16 +197,16 @@
     "id": "ledlenser-hf8r-core",
     "modelo": "Ledlenser HF8R Core",
     "motivo": {
-     "es": "Muy buena nota (8,9). A 30/12/2026 solo hemos podido confirmar existencias en una tienda, y pedimos dos.",
-     "en": "A very good score (8.9). As of 30/12/2026 we have only been able to confirm stock in one shop, and we require two.",
-     "de": "Sehr gute Note (8,9). Stand 30.12.2026 konnten wir den Bestand nur in einem Shop bestätigen, und wir verlangen zwei.",
-     "fr": "Très bonne note (8,9). Au 30/12/2026, nous n'avons pu confirmer du stock que dans une boutique, et nous en exigeons deux.",
-     "it": "Ottimo voto (8,9). Al 30/12/2026 abbiamo potuto confermare la disponibilità in un solo negozio e ne chiediamo due."
+     "es": "Muy buena nota (8,9). A 01/01/2027 aún no hemos podido confirmar que lo tenga una de las tiendas con las que trabajamos.",
+     "en": "Very good score (8.9). As of 01/01/2027 we haven't yet been able to confirm stock at any of the shops we work with.",
+     "de": "Sehr gute Note (8,9). Am 01.01.2027 konnten wir noch nicht bestätigen, dass einer der Shops, mit denen wir arbeiten, sie vorrätig hat.",
+     "fr": "Très bonne note (8,9). Au 01/01/2027, nous n'avons pas encore pu confirmer sa disponibilité dans l'une des boutiques avec lesquelles nous travaillons.",
+     "it": "Ottimo voto (8,9). Al 01/01/2027 non abbiamo ancora potuto confermare che sia disponibile in uno dei negozi con cui lavoriamo."
     },
     "enlace": "petzl-nao-rl",
     "requiere": "",
     "alerta": "entra",
-    "comprobado": "30/12/2026"
+    "comprobado": "01/01/2027"
    },
    {
     "grupo": "no_entra",
@@ -495,32 +495,32 @@
     "id": "rab-neutrino-pro-hoody",
     "modelo": "Rab Neutrino Pro",
     "motivo": {
-     "es": "Tendría la mejor nota de la categoría (8,7). Está agotado en las dos tiendas que miramos.",
-     "en": "It would have the best score in the category (8.7). It is sold out in the two shops we checked.",
-     "de": "Sie hätte die beste Note der Kategorie (8,7). In den beiden geprüften Shops ist sie ausverkauft.",
-     "fr": "Elle aurait la meilleure note de la catégorie (8,7). Elle est épuisée dans les deux boutiques consultées.",
-     "it": "Avrebbe il voto migliore della categoria (8,7). È esaurito nei due negozi che abbiamo controllato."
+     "es": "Tendría la mejor nota de la categoría (8,7). A 01/01/2027 está agotado o con las últimas tallas en las tiendas que miramos.",
+     "en": "It would have the best score in the category (8.7). As of 01/01/2027 it is sold out or down to the last sizes at the shops we checked.",
+     "de": "Sie hätte die beste Note der Kategorie (8,7). Am 01.01.2027 ist sie in den geprüften Shops ausverkauft oder nur noch in letzten Größen erhältlich.",
+     "fr": "Elle aurait la meilleure note de la catégorie (8,7). Au 01/01/2027, elle est épuisée ou réduite aux dernières tailles dans les boutiques consultées.",
+     "it": "Avrebbe il voto migliore della categoria (8,7). Al 01/01/2027 è esaurito o con le ultime taglie nei negozi che abbiamo controllato."
     },
     "enlace": "",
     "requiere": "",
     "alerta": "entra",
-    "comprobado": "30/12/2026"
+    "comprobado": "01/01/2027"
    },
    {
     "grupo": "espera",
     "id": "rab-microlight-alpine-aw26",
     "modelo": "Rab Microlight Alpine (2026)",
     "motivo": {
-     "es": "La versión nueva del que ya tenemos, con la misma nota. Entrará cuando la vendan dos tiendas que envíen a España.",
-     "en": "The new version of the one we already have, with the same score. It will come in when two shops that ship to Spain sell it.",
-     "de": "Die neue Version der Jacke, die wir schon haben, mit derselben Note. Sie kommt dazu, sobald zwei Shops sie verkaufen, die nach Spanien liefern.",
-     "fr": "La nouvelle version de celle que nous avons déjà, avec la même note. Elle entrera quand deux boutiques livrant en Espagne la vendront.",
-     "it": "La nuova versione di quello che abbiamo già, con lo stesso voto. Entrerà quando lo venderanno due negozi che spediscono in Spagna."
+     "es": "Saca la misma nota que la que ya tenemos y sirve para lo mismo. Entrará cuando la actual se agote.",
+     "en": "It gets the same score as the one we already have and does the same job. It will come in when the current one sells out.",
+     "de": "Sie bekommt dieselbe Note wie die, die wir schon haben, und dient demselben Zweck. Sie kommt, wenn die aktuelle ausverkauft ist.",
+     "fr": "Elle obtient la même note que celle que nous avons déjà et sert au même usage. Elle entrera quand l'actuelle sera épuisée.",
+     "it": "Ottiene lo stesso voto di quella che abbiamo già e serve allo stesso scopo. Entrerà quando l'attuale si esaurirà."
     },
     "enlace": "rab-microlight-alpine-jacket",
     "requiere": "",
     "alerta": "entra",
-    "comprobado": "25/12/2026"
+    "comprobado": "01/01/2027"
    },
    {
     "grupo": "no_entra",
@@ -603,14 +603,6 @@
     "requiere": "",
     "alerta": "entra",
     "comprobado": "25/12/2026"
-   },
-   {
-    "grupo": "agotado",
-    "id": "pajak-core-350",
-    "modelo": "Pajak Core 350",
-    "desde": "22/12/2026",
-    "enlace": "pajak-core-350",
-    "alerta": "vuelve"
    }
   ],
   "botas-de-trekking": [
